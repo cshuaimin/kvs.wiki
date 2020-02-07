@@ -1,0 +1,1 @@
+It seems that writing what I learned from the project to its wiki page is better than writing a separate blog post.
